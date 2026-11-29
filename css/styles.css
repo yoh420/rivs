@@ -485,6 +485,13 @@ section { position: relative; }
 }
 .split__visual svg { width: 62%; height: 62%; opacity: 0.9; filter: drop-shadow(0 6px 10px rgba(0,0,0,0.25)); }
 
+.split__visual--photo { background: var(--nm-base); padding: 0; }
+.split__visual--photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+.service-breadcrumb { font-size: 14px; color: var(--ink-soft); margin: 0 0 18px; }
+.service-breadcrumb a { color: var(--teal-600); text-decoration: none; }
+.service-breadcrumb a:hover { text-decoration: underline; }
+
 .card ul.feature-list {
   list-style: none;
   margin: 0;
